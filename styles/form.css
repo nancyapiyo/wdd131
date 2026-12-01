@@ -1,213 +1,207 @@
-/* General page styling */
 * {
     box-sizing: border-box;
 }
 
+:root {
+    --purple: #401356;
+    --purple-dark: #350c46;
+    --panel: #dfe0f0;
+    --ink: #111;
+    --border: #aeb1b8;
+}
+
 body {
+    min-height: 100vh;
     margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f1f5f9;
-    color: #263445;
-    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    color: var(--ink);
+    font-family: "Roboto", sans-serif;
 }
 
 header {
-    background-color: #173b57;
-    color: white;
+    background: #820b0b;
+    color: #fff;
     text-align: center;
-    padding: 25px 15px;
 }
 
 header h1 {
     margin: 0;
-    font-size: 2rem;
+    padding: 1.05rem 1rem;
+    font-size: clamp(1.5rem, 5vw, 2rem);
 }
 
-header p {
-    margin-bottom: 0;
-}
-
-/* Main form container */
 main {
-    max-width: 650px;
-    margin: 30px auto;
-    padding: 20px;
+    width: 100%;
+    max-width: 430px;
+    flex: 1;
+    margin: 0 auto;
+    padding: 1.25rem 1.1rem;
+    background: var(--panel);
 }
 
 form {
-    background-color: white;
-    padding: 25px;
-    border-radius: 10px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
 }
 
-/* Form sections */
-fieldset {
-    border: 1px solid #cbd5e1;
-    border-radius: 7px;
-    padding: 18px;
-    margin-bottom: 22px;
+.form-field,
+.rating-field,
+.features-field {
+    margin: 0;
+    padding: 0;
+    border: 0;
 }
 
-legend {
-    font-weight: bold;
-    color: #173b57;
-    padding: 0 8px;
-    font-size: 1.1rem;
-}
-
-label {
+.form-field label,
+.form-field legend,
+fieldset legend {
     display: block;
-    margin: 12px 0 6px;
-    font-weight: 600;
+    margin-bottom: 0.45rem;
+    font-weight: 700;
 }
 
-/* Input fields */
-input[type="text"],
-input[type="date"],
+fieldset legend {
+    padding: 0;
+}
+
 select,
+input[type="date"],
+input[type="text"],
 textarea {
     width: 100%;
-    padding: 12px;
-    border: 1px solid #94a3b8;
-    border-radius: 5px;
-    font-size: 1rem;
-    font-family: inherit;
-    background-color: #fff;
+    min-height: 44px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    background: #fff;
+    color: #111;
+    font: inherit;
+}
+
+select,
+input[type="date"],
+input[type="text"] {
+    padding: 0.55rem 0.65rem;
 }
 
 textarea {
+    padding: 0.65rem;
     resize: vertical;
 }
 
-input:focus,
-select:focus,
-textarea:focus {
-    outline: 2px solid #2563eb;
-    border-color: #2563eb;
+em {
+    font-weight: 400;
 }
 
-.instruction {
-    font-size: 0.95rem;
-}
-
-/* Rating section */
 .rating-options {
-    display: flex;
-    justify-content: space-between;
-    gap: 8px;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: start;
+    text-align: center;
 }
 
 .rating-options label {
-    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0;
+    font-weight: 400;
     cursor: pointer;
-    margin: 5px 0;
-}
-
-.rating-options input {
-    display: block;
-    margin: 0 auto 5px;
 }
 
 .rating-options span {
-    color: #e5a000;
-    font-size: 1.3rem;
+    min-height: 1.25rem;
+    white-space: nowrap;
 }
 
-.rating-options small {
-    display: block;
+input[type="radio"] {
+    width: 22px;
+    height: 22px;
+    margin: 0;
 }
 
-/* Checkboxes */
-input[type="checkbox"] {
-    width: 18px;
-    height: 18px;
-    margin-right: 8px;
-    accent-color: #173b57;
+.features-field {
+    display: grid;
+    gap: 0.35rem;
 }
 
-/* Submit button */
-input[type="submit"] {
+.features-field legend {
     width: 100%;
-    padding: 14px;
-    background-color: #173b57;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    font-size: 1.1rem;
-    font-weight: bold;
+}
+
+.features-field label {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin: 0;
+    font-weight: 400;
+}
+
+input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    flex: 0 0 22px;
+    margin: 0;
+}
+
+.submit-button {
+    min-height: 48px;
+    border: 1px solid #777;
+    background: #fff;
+    color: #111;
+    font: 700 1.25rem "Roboto", sans-serif;
     cursor: pointer;
 }
 
-input[type="submit"]:hover {
-    background-color: #2563eb;
+.submit-button:hover,
+.submit-button:focus-visible {
+    background: #ececec;
 }
 
-/* Confirmation page */
-.confirmation {
-    background-color: white;
-    padding: 35px 25px;
-    border-radius: 10px;
-    text-align: center;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
-}
-
-.confirmation h2 {
-    color: #173b57;
-}
-
-.confirmation a {
-    display: inline-block;
-    margin-top: 15px;
-    padding: 12px 22px;
-    background-color: #173b57;
-    color: white;
-    text-decoration: none;
-    border-radius: 5px;
-}
-
-.confirmation a:hover {
-    background-color: #2563eb;
-}
-
-/* Footer */
 footer {
-    background-color: #173b57;
-    color: white;
+    padding: 0.8rem 1rem;
+    background: var(--purple);
+    color: #fff;
     text-align: center;
-    padding: 18px;
-    margin-top: 30px;
 }
 
 footer p {
-    margin: 5px;
+    margin: 0.15rem 0;
 }
 
-/* Mobile responsive design */
-@media screen and (max-width: 600px) {
-    header h1 {
-        font-size: 1.6rem;
-    }
+footer {
+    background: #520423;
+}
 
+.confirmation {
+    min-height: 360px;
+}
+
+.confirmation section {
+    margin: 1rem 0;
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    background: #fff;
+    text-align: center;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 0.75rem;
+    padding: 0.65rem 1rem;
+    border: 1px solid var(--purple);
+    color: var(--purple);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+@media (min-width: 700px) {
     main {
-        margin: 15px auto;
-        padding: 12px;
-    }
-
-    form {
-        padding: 16px;
-    }
-
-    fieldset {
-        padding: 13px;
-    }
-
-    .rating-options {
-        justify-content: space-around;
+        max-width: 650px;
     }
 
     .rating-options span {
-        font-size: 1rem;
-    }
-}
+        font-size: 1.05rem;
