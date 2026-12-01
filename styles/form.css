@@ -21,7 +21,7 @@ body {
 }
 
 header {
-    background: #820b0b;
+    background: #090641;
     color: #fff;
     text-align: center;
 }
@@ -173,7 +173,7 @@ footer p {
 }
 
 footer {
-    background: #520423;
+    background: #090641;
 }
 
 .confirmation {
@@ -205,3 +205,5 @@ footer {
 
     .rating-options span {
         font-size: 1.05rem;
+    }
+}
