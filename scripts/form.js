@@ -5,6 +5,7 @@ const products = [
     { id: "ac-2000", name: "low voltage reactor", averagerating: 3.9 },
     { id: "jj-1969", name: "warp equalizer", averagerating: 5.0 }
 ];
+
 document.addEventListener("DOMContentLoaded", () => {
     const productSelect = document.getElementById("productName");
 
