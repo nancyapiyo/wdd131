@@ -1,0 +1,213 @@
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #263445;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #173b57;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Main form container */
+main {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Form sections */
+fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    padding: 18px;
+    margin-bottom: 22px;
+}
+
+legend {
+    font-weight: bold;
+    color: #173b57;
+    padding: 0 8px;
+    font-size: 1.1rem;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: 600;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+    background-color: #fff;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #2563eb;
+    border-color: #2563eb;
+}
+
+.instruction {
+    font-size: 0.95rem;
+}
+
+/* Rating section */
+.rating-options {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.rating-options label {
+    text-align: center;
+    cursor: pointer;
+    margin: 5px 0;
+}
+
+.rating-options input {
+    display: block;
+    margin: 0 auto 5px;
+}
+
+.rating-options span {
+    color: #e5a000;
+    font-size: 1.3rem;
+}
+
+.rating-options small {
+    display: block;
+}
+
+/* Checkboxes */
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    accent-color: #173b57;
+}
+
+/* Submit button */
+input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background-color: #173b57;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #2563eb;
+}
+
+/* Confirmation page */
+.confirmation {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.confirmation h2 {
+    color: #173b57;
+}
+
+.confirmation a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    background-color: #173b57;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.confirmation a:hover {
+    background-color: #2563eb;
+}
+
+/* Footer */
+footer {
+    background-color: #173b57;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Mobile responsive design */
+@media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    main {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    form {
+        padding: 16px;
+    }
+
+    fieldset {
+        padding: 13px;
+    }
+
+    .rating-options {
+        justify-content: space-around;
+    }
+
+    .rating-options span {
+        font-size: 1rem;
+    }
+}
