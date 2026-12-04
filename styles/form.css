@@ -2,14 +2,16 @@
     box-sizing: border-box;
 }
 
+/* Consistent color palette */
 :root {
-    --purple: #401356;
-    --purple-dark: #350c46;
-    --navy: #090641;
-    --panel: #dfe0f0;
-    --ink: #111111;
-    --border: #aeb1b8;
-    --white: #ffffff;
+    --primary: #401356;
+    --primary-dark: #350C46;
+    --background: #F5F3F8;
+    --panel: #EAE5F0;
+    --text: #222222;
+    --border: #C8C2CE;
+    --white: #FFFFFF;
+    --hover: #E2DCE9;
 }
 
 body {
@@ -17,13 +19,14 @@ body {
     margin: 0;
     display: flex;
     flex-direction: column;
-    background: var(--white);
-    color: var(--ink);
+    background: var(--background);
+    color: var(--text);
     font-family: "Roboto", sans-serif;
 }
 
+/* Header */
 header {
-    background: var(--navy);
+    background: var(--primary);
     color: var(--white);
     text-align: center;
 }
@@ -34,6 +37,7 @@ header h1 {
     font-size: clamp(1.5rem, 5vw, 2rem);
 }
 
+/* Main content */
 main {
     width: 100%;
     max-width: 430px;
@@ -43,6 +47,7 @@ main {
     background: var(--panel);
 }
 
+/* Form layout */
 form {
     display: flex;
     flex-direction: column;
@@ -57,6 +62,7 @@ form {
     border: 0;
 }
 
+/* Labels */
 .form-field label,
 .form-field legend,
 fieldset legend {
@@ -69,6 +75,7 @@ fieldset legend {
     padding: 0;
 }
 
+/* Form inputs */
 select,
 input[type="date"],
 input[type="text"],
@@ -76,9 +83,9 @@ textarea {
     width: 100%;
     min-height: 44px;
     border: 1px solid var(--border);
-    border-radius: 3px;
+    border-radius: 5px;
     background: var(--white);
-    color: var(--ink);
+    color: var(--text);
     font: inherit;
 }
 
@@ -93,10 +100,20 @@ textarea {
     resize: vertical;
 }
 
+/* Input focus */
+select:focus,
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+    border-color: var(--primary);
+}
+
 em {
     font-weight: 400;
 }
 
+/* Rating options */
 .rating-options {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -123,8 +140,10 @@ input[type="radio"] {
     width: 22px;
     height: 22px;
     margin: 0;
+    accent-color: var(--primary);
 }
 
+/* Features checkboxes */
 .features-field {
     display: grid;
     gap: 0.35rem;
@@ -147,25 +166,30 @@ input[type="checkbox"] {
     height: 22px;
     flex: 0 0 22px;
     margin: 0;
+    accent-color: var(--primary);
 }
 
+/* Submit button */
 .submit-button {
     min-height: 48px;
-    border: 1px solid #777777;
-    background: var(--white);
-    color: var(--ink);
+    border: 1px solid var(--primary);
+    border-radius: 5px;
+    background: var(--primary);
+    color: var(--white);
     font: 700 1.25rem "Roboto", sans-serif;
     cursor: pointer;
+    transition: background 0.2s ease;
 }
 
 .submit-button:hover,
 .submit-button:focus-visible {
-    background: #ececec;
+    background: var(--primary-dark);
 }
 
+/* Footer */
 footer {
     padding: 0.8rem 1rem;
-    background: var(--navy);
+    background: var(--primary);
     color: var(--white);
     text-align: center;
 }
@@ -174,6 +198,7 @@ footer p {
     margin: 0.15rem 0;
 }
 
+/* Confirmation page */
 .confirmation {
     min-height: 360px;
 }
@@ -182,20 +207,29 @@ footer p {
     margin: 1rem 0;
     padding: 1.5rem;
     border: 1px solid var(--border);
+    border-radius: 5px;
     background: var(--white);
     text-align: center;
 }
 
+/* Back link */
 .back-link {
     display: inline-block;
     margin-top: 0.75rem;
     padding: 0.65rem 1rem;
-    border: 1px solid var(--purple);
-    color: var(--purple);
+    border: 1px solid var(--primary);
+    border-radius: 5px;
+    color: var(--primary);
     font-weight: 700;
     text-decoration: none;
+    transition: background 0.2s ease;
 }
 
+.back-link:hover {
+    background: var(--hover);
+}
+
+/* Responsive design */
 @media (min-width: 700px) {
     main {
         max-width: 650px;
