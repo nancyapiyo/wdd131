@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn how to volunteer and express your interest in supporting children through GVCV.">
+    <title>Volunteer With Us | GVCV</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">GVCV<span>.</span></a>
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="programs.html">Programs</a>
+                <a href="volunteer.html" aria-current="page">Volunteer</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">Give Your Time. Share Your Skills.</p>
+                <h1>Become a Volunteer</h1>
+                <p>Be part of a community that believes every child matters.</p>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="volunteer-intro">
+                <h2>Why Volunteer?</h2>
+                <p>
+                    Volunteering is an opportunity to share knowledge,
+                    develop relationships and contribute to positive
+                    community change. You do not need to be an expert
+                    to make a meaningful contribution.
+                </p>
+            </div>
+
+            <div class="card-grid">
+                <article class="simple-card">
+                    <h3>Share Your Knowledge</h3>
+                    <p>Help children develop reading, writing and other skills.</p>
+                </article>
+                <article class="simple-card">
+                    <h3>Support the Community</h3>
+                    <p>Contribute to organized activities and community initiatives.</p>
+                </article>
+                <article class="simple-card">
+                    <h3>Inspire Children</h3>
+                    <p>Encourage confidence, creativity and positive development.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section light-bg">
+            <div class="container form-container">
+                <div>
+                    <p class="eyebrow">Join the Community</p>
+                    <h2>Volunteer Interest Form</h2>
+                    <p>
+                        Complete the form below to record your interest.
+                        This demonstration website saves your submission
+                        locally in your browser. It does not send personal
+                        information to an organization.
+                    </p>
+                    <p class="safety-note">
+                        Volunteers must follow appropriate child protection
+                        requirements and organizational safeguarding procedures.
+                    </p>
+                </div>
+
+                <form id="volunteer-form">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" autocomplete="name" required minlength="2"
+                        placeholder="Enter your full name">
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required
+                        placeholder="example@email.com">
+
+                    <label for="phone">Phone Number (Optional)</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="Enter your phone number">
+
+                    <label for="program">Preferred Volunteer Program</label>
+                    <select id="program" name="program" required>
+                        <option value="">Choose a program</option>
+                        <option value="Tutoring and Education">Tutoring and Education</option>
+                        <option value="Child Mentorship">Child Mentorship</option>
+                        <option value="Community Support Drives">Community Support Drives</option>
+                    </select>
+
+                    <label for="availability">Availability</label>
+                    <select id="availability" name="availability" required>
+                        <option value="">Select availability</option>
+                        <option value="Weekdays">Weekdays</option>
+                        <option value="Weekends">Weekends</option>
+                        <option value="Flexible">Flexible</option>
+                    </select>
+
+                    <label for="message">Why would you like to volunteer?</label>
+                    <textarea id="message" name="message" rows="5" required minlength="10"
+                        placeholder="Tell us about your interest..."></textarea>
+
+                    <label class="consent">
+                        <input type="checkbox" id="consent" required>
+                        I understand that this is an interest form and
+                        that child protection guidelines must be followed.
+                    </label>
+
+                    <button type="submit" class="btn">Submit Interest</button>
+                    <p id="form-message" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="section container">
+            <h2>Volunteer Opportunities</h2>
+            <p>Explore some of the ways you could contribute.</p>
+            <div id="opportunity-list" class="opportunity-list"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <h2>GVCV<span>.</span></h2>
+                <p>Volunteer With Love For Children — Caring For The Future.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="programs.html">Programs</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="references.html">References</a>
+            </div>
+            <p class="copyright">
+                &copy; <span id="current-year"></span> GVCV. Educational project.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>
