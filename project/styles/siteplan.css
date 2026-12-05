@@ -172,6 +172,7 @@ code {
 .font-body-sample {
     font-family: var(--font-body);
 }
+
 .wireframe {
     background-color: #FAF7F2;
     border: 2px solid #1E4D3B;
